@@ -1,19 +1,27 @@
-"""Sauvage at Home: one original DIY eau de parfum recipe.
+"""DIY fresh woody-spicy eau de parfum, 30 ml at 15% concentrate.
+Original recipe composed for make.fun.
 
-Entry for make.fun.
+SAFETY FIRST: do not apply undiluted essential oils to skin; test each
+material for allergy on a small patch, keep away from eyes, and store the
+blend out of reach of children. If irritation appears, stop using it.
+
+Concentrate (4.5 g total, 15% of 30 ml):
+- bergamot oil 22% (0.99 g)
+- grapefruit oil 12% (0.54 g)
+- pink pepper oil 6% (0.27 g)
+- lavender oil 14% (0.63 g)
+- cedarwood oil 20% (0.90 g)
+- vetiver oil 10% (0.45 g)
+- ambrette seed oil 8% (0.36 g)
+- iso e super 8% (0.36 g)
+
+Mixing order: weigh the base woods (cedarwood, vetiver, iso e super)
+first, add the heart (lavender, ambrette), then the top notes
+(bergamot, grapefruit, pink pepper), and swirl gently until uniform.
+Top up with 25.5 ml perfumer's alcohol, shake, then macerate 3 weeks
+in a cool dark place, shaking every few days. Filter, bottle, and let
+the finished perfume rest 3 days before wearing.
 """
 
-RECIPE = """Sauvage-inspired DIY eau de parfum, 30 ml at 15% (original formula, not Dior's)
-Safety first: work ventilated, away from flame (perfumer's alcohol is flammable); patch-test the finished spray on inner elbow for 24 h; stop if it itches or burns; store capped, cool and dark, away from children and eyes.
-Concentrate, by weight (4.50 g total): ambroxan 1.80 g (40%, the dry mineral base), Calabrian bergamot FCF oil 1.08 g (24%, bright top), lavender oil 0.72 g (16%, aromatic heart), Sichuan pepper oil 0.36 g (8%, fizzy spice), star anise oil 0.27 g (6%, sweet licorice facet), vanilla absolute 10% dilution 0.27 g (6%, softens the base without turning gourmand).
-Mixing order: dissolve ambroxan in half the alcohol in a glass beaker, stir until clear; add vanilla, star anise, Sichuan pepper, then lavender, then bergamot last so the volatile top notes lose least; add perfumer's alcohol to 30.0 g total (25.50 g alcohol, a 15% concentrate by weight), cap, shake 30 seconds.
-Maceration: rest sealed in the dark 14 days, shake briefly daily; chill 24 h, coffee-filter if cloudy, then bottle in a clean 30 ml atomizer. Rest 3 more days before first wear; two sprays is plenty at 15%."""
-
-
-def main() -> None:
-    """Print the recipe, nothing else."""
-    print(RECIPE)
-
-
 if __name__ == "__main__":
-    main()
+    print(__doc__.strip())

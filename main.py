@@ -1,26 +1,29 @@
-"""DIY fresh woody-spicy eau de parfum, 30 ml at 15% concentrate.
-Original recipe composed for make.fun.
+"""Homemade crisp woody-spicy eau de parfum, 30 ml at 15% strength.
+My own blend, written from scratch.
 
-SAFETY FIRST: do not apply undiluted essential oils to skin; test each
-material for allergy on a small patch, keep away from eyes, and store the
-blend out of reach of children. If irritation appears, stop using it.
+CAUTION FIRST: never put neat oils straight on your skin, patch-test
+every ingredient on a small area, keep it clear of your eyes, and store
+the bottle somewhere children cannot reach. Stop wearing it if your
+skin reacts.
 
-Concentrate (4.5 g total, 15% of 30 ml):
-- bergamot oil 22% (0.99 g)
-- grapefruit oil 12% (0.54 g)
-- pink pepper oil 6% (0.27 g)
-- lavender oil 14% (0.63 g)
-- cedarwood oil 20% (0.90 g)
-- vetiver oil 10% (0.45 g)
-- ambrette seed oil 8% (0.36 g)
-- iso e super 8% (0.36 g)
+Concentrate (4.5 g in total, 15% of the 30 ml bottle):
+- lemon oil 18% (0.81 g)
+- black pepper oil 7% (0.32 g)
+- cardamom oil 5% (0.22 g)
+- rosemary oil 9% (0.41 g)
+- geranium oil 11% (0.50 g)
+- sandalwood oil 24% (1.08 g)
+- patchouli oil 12% (0.54 g)
+- amber accord 14% (0.63 g)
 
-Mixing order: weigh the base woods (cedarwood, vetiver, iso e super)
-first, add the heart (lavender, ambrette), then the top notes
-(bergamot, grapefruit, pink pepper), and swirl gently until uniform.
-Top up with 25.5 ml perfumer's alcohol, shake, then macerate 3 weeks
-in a cool dark place, shaking every few days. Filter, bottle, and let
-the finished perfume rest 3 days before wearing.
+How to build it: weigh the deep notes (sandalwood, patchouli, amber)
+first, stir in the middle notes (rosemary, geranium), then finish with
+the bright top notes (lemon, black pepper, cardamom) and swirl until
+it looks even. Pour in 25.5 ml of perfumer's alcohol, give it a firm
+shake, and leave it to mature for four weeks in a cool, dark cupboard,
+shaking it twice a week. Strain it, decant into a clean bottle, and
+let the finished scent settle for two days before you wear it.
+Label the bottle with the date and the blend name.
 """
 
 if __name__ == "__main__":
